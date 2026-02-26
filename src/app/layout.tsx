@@ -280,17 +280,21 @@ function Footer() {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="th">
+    <html lang="th" className="light">
       <head>
+        <meta name="color-scheme" content="light" />
         <link
           href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Sans+Thai:wght@300;400;500;600&family=Cinzel:wght@400;600&display=swap"
           rel="stylesheet"
+          
         />
       </head>
       <body
         style={{ fontFamily: "'Noto Sans Thai', sans-serif" }}
         className="bg-[#F7F4EF] text-[#1A1A2E] antialiased"
-      >
+        
+>
+      
         <Navbar />
         <main>{children}</main>
         <Footer />
